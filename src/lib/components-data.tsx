@@ -1,5 +1,5 @@
 import type { LucideIcon } from "lucide-react";
-import { Button, CreditCard } from "lucide-react";
+import { Square, CreditCard } from "lucide-react";
 import PrimaryButton from "@/components/showcase/primary-button";
 import GradientButton from "@/components/showcase/gradient-button";
 import OutlineButton from "@/components/showcase/outline-button";
@@ -32,7 +32,7 @@ export const componentsData: Category[] = [
     name: "Buttons",
     slug: "buttons",
     description: "Various styles of buttons for user actions.",
-    icon: Button,
+    icon: Square,
     components: [
       {
         name: "Primary Button",
@@ -48,8 +48,8 @@ export default function PrimaryButton() {
 }`,
         },
         usage: [
-          "Import the `Button` component from \`@/components/ui/button\`.",
-          "Use it in your JSX: \`<Button>Your Text</Button>\`.",
+          "Import the `Button` component from `@/components/ui/button`.",
+          "Use it in your JSX: `<Button>Your Text</Button>`.",
           "By default, it uses the 'default' variant which is styled as the primary button.",
         ],
       },
@@ -67,8 +67,8 @@ export default function OutlineButton() {
 }`,
         },
         usage: [
-          "Import the `Button` component from \`@/components/ui/button\`.",
-          "Add the \`variant=\"outline\"\` prop to style it as an outline button.",
+          "Import the `Button` component from `@/components/ui/button`.",
+          "Add the `variant=\"outline\"` prop to style it as an outline button.",
         ],
       },
       {
@@ -95,9 +95,9 @@ export default function OutlineButton() {
 // The component uses these theme colors for its gradient effect.`,
         },
         usage: [
-          "This is a custom button that does not use the standard \`Button\` component.",
+          "This is a custom button that does not use the standard `Button` component.",
           "Copy the JSX into your component file.",
-          "Ensure your \`tailwind.config.ts\` has \`primary\` and \`accent\` colors defined in the theme for the effect to work correctly.",
+          "Ensure your `tailwind.config.ts` has `primary` and `accent` colors defined in the theme for the effect to work correctly.",
         ],
       },
     ],
@@ -144,7 +144,7 @@ export default function SimpleCard() {
 }`,
         },
         usage: [
-          "Import the various Card components (\`Card\`, \`CardHeader\`, etc.) from \`@/components/ui/card\`.",
+          "Import the various Card components (`Card`, `CardHeader`, etc.) from `@/components/ui/card`.",
           "Assemble them as shown in the example.",
           "The Card components provide a flexible structure for your content.",
         ],

@@ -11,7 +11,7 @@ export default function ComponentsPage() {
   return (
     <div className="p-8 text-center">
       <h1 className="text-2xl font-bold">No components found.</h1>
-      <p className="text-muted-foreground">Please add component categories to `src/lib/components-data.ts`.</p>
+      <p className="text-muted-foreground">Please add component categories to `src/lib/components-data.tsx`.</p>
     </div>
   );
 }

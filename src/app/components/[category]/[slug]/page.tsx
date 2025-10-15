@@ -93,7 +93,7 @@ export default function ComponentPage({ params }: ComponentPageProps) {
         <TabsContent value="usage" className="mt-4 text-sm max-w-none bg-card p-6 rounded-lg border">
           <ul className="list-disc pl-5 space-y-2">
             {component.usage.map((step, index) => (
-              <li key={index} dangerouslySetInnerHTML={{ __html: step.replace(/`([^`]+)`/g, '<code class="bg-muted text-muted-foreground font-semibold px-1 py-0.5 rounded-sm">\$1</code>') }}></li>
+              <li key={index} dangerouslySetInnerHTML={{ __html: step.replace(/`([^`]+)`/g, '<code class="bg-muted text-muted-foreground font-semibold px-1 py-0.5 rounded-sm">$1</code>') }}></li>
             ))}
           </ul>
         </TabsContent>
